@@ -1,5 +1,0 @@
-datos de git local:
-
-user.name: "ManuelBP"
-
-user.mail: "mabaquerop@gmail.com"
