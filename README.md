@@ -20,11 +20,16 @@ A continuación, el listado de evidencias documentadas en este repositorio:
 | # | Laboratorio | Servicios AWS / Tecnologías | Enlace |
 |---|-------------|-----------------------------|--------|
 | 01 | Laboratorio Linux | Linux | [Ver evidencia](./Laboratorio1_Linux) |
-| 02 | [Nombre del Laboratorio 2, ej. Despliegue de instancia EC2] | EC2, Security Groups, SSH | [Ver evidencia](./laboratorios/02-nombre-lab/) |
-| 03 | [Nombre del Laboratorio 3, ej. Almacenamiento en S3] | S3, Bucket Policies, Versioning | [Ver evidencia](./laboratorios/03-nombre-lab/) |
-| 04 | [Nombre del Laboratorio 4, ej. Configuración de VPC] | VPC, Subnets, Route Tables, IGW | [Ver evidencia](./laboratorios/04-nombre-lab/) |
-| 05 | [Nombre del Laboratorio 5, ej. Función Lambda] | Lambda, CloudWatch, IAM Roles | [Ver evidencia](./laboratorios/05-nombre-lab/) |
+| 02 | Examen 29 septiembre | EC2, EBS, S3 | [Ver evidencia](./examen29sept/) |
+| 03 | Practica Data Lake | Data Lake | [Ver evidencia](./Practica_DataLake_19oct/) |
+| 04 | Practica Elastic BeanStalk | Elastic BeanStalk | [Ver evidencia](./Practica_ElasticBeanStalk_22oct/) |
+| 05 | Examen Teórico  | Lambda, S3, IAM Roles, Artifact, Dynamo DB, Aurora| [Ver evidencia](./ExamenTeorico23oct/) |
+| 06 | Examen Practico | Lambda, Autoscaling, CloudWatch | [Ver evidencia](./ExamenPractico26oct/) |
+| 06 | Laboratorio Git/GitHub | Git, GitHub | [Ver evidencia](./Laboratorio Git/) |
 | 06 | [Nombre del Laboratorio 6] | [Servicios utilizados] | [Ver evidencia](./laboratorios/06-nombre-lab/) |
+| 06 | [Nombre del Laboratorio 6] | [Servicios utilizados] | [Ver evidencia](./laboratorios/06-nombre-lab/) |
+| 06 | [Nombre del Laboratorio 6] | [Servicios utilizados] | [Ver evidencia](./laboratorios/06-nombre-lab/) |
+
 
 *(Esta tabla se actualizará conforme avance en el bootcamp.)*
 
