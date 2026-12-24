@@ -19,7 +19,7 @@ A continuación, el listado de evidencias documentadas en este repositorio:
 
 | # | Laboratorio | Servicios AWS / Tecnologías | Enlace |
 |---|-------------|-----------------------------|--------|
-| 01 | [Nombre del Laboratorio 1, ej. Configuración inicial de AWS] | IAM, AWS Console, MFA | [Ver evidencia](./laboratorios/01-nombre-lab/) |
+| 01 | Laboratorio Linux | Linux | [Ver evidencia](./Laboratorio1_Linux) |
 | 02 | [Nombre del Laboratorio 2, ej. Despliegue de instancia EC2] | EC2, Security Groups, SSH | [Ver evidencia](./laboratorios/02-nombre-lab/) |
 | 03 | [Nombre del Laboratorio 3, ej. Almacenamiento en S3] | S3, Bucket Policies, Versioning | [Ver evidencia](./laboratorios/03-nombre-lab/) |
 | 04 | [Nombre del Laboratorio 4, ej. Configuración de VPC] | VPC, Subnets, Route Tables, IGW | [Ver evidencia](./laboratorios/04-nombre-lab/) |
