@@ -13,7 +13,7 @@ Aquí se documenta de forma organizada prácticas, ejercicios y casos de estudio
 
 > 💼 **Sobre mi perfil:** Tecnólogo Industrial con experiencia en logística, comercial, gestión de cartera y apoyo administrativo, además de 3 años como socio en el sector de frutas frescas. Actualmente en transición hacia el sector TIC, combinando mi visión analítica y de gestión de procesos con habilidades técnicas en Cloud Computing y redes de datos.
 
-## 📂 Índice de Laboratorios
+## 📂 Índice de Repositorio
 
 A continuación, el listado de evidencias documentadas en este repositorio:
 
