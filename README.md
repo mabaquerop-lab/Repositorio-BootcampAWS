@@ -19,19 +19,23 @@ A continuación, el listado de evidencias documentadas en este repositorio:
 
 | # | Laboratorio | Servicios AWS / Tecnologías | Enlace |
 |---|-------------|-----------------------------|--------|
+| 10 | Laboratorio Cotización AWS| Pricing Calculator | [Ver evidencia](./PracticaCotizacion_ServiciosAWS.pdf) |
 | 01 | Laboratorio Linux | Linux | [Ver evidencia](./Laboratorio1_Linux) |
 | 02 | Examen 29 septiembre | EC2, EBS, S3 | [Ver evidencia](./examen29sept/) |
 | 03 | Practica Data Lake | Data Lake | [Ver evidencia](./Practica_DataLake_19oct/) |
 | 04 | Practica Elastic BeanStalk | Elastic BeanStalk | [Ver evidencia](./Practica_ElasticBeanStalk_22oct/) |
 | 05 | Examen Teórico  | Lambda, S3, IAM Roles, Artifact, Dynamo DB, Aurora| [Ver evidencia](./ExamenTeorico23oct/) |
 | 06 | Examen Practico | Lambda, Autoscaling, CloudWatch | [Ver evidencia](./ExamenPractico26oct/) |
-| 06 | Laboratorio Git/GitHub | Git, GitHub | [Ver evidencia](./Laboratorio Git/) |
-| 06 | [Nombre del Laboratorio 6] | [Servicios utilizados] | [Ver evidencia](./laboratorios/06-nombre-lab/) |
-| 06 | [Nombre del Laboratorio 6] | [Servicios utilizados] | [Ver evidencia](./laboratorios/06-nombre-lab/) |
-| 06 | [Nombre del Laboratorio 6] | [Servicios utilizados] | [Ver evidencia](./laboratorios/06-nombre-lab/) |
+| 07 | Laboratorio Git/GitHub | Git, GitHub | [Ver evidencia](./Laboratorio_Git/) |
+| 08 | Laboratorio API Gateway | API Gateway | [Ver evidencia](./Laboratorio_APIGateway/) |
+| 09 | Laboratorio CI/CD | herramientas asociadas CI/CD | [Ver evidencia](./Laboratorio_CICD/) |
+| 10 | Laboratorio GitHub Actions para CI/CD | GitHub Actions | [Ver evidencia](./Lab-GitHubActions/) |
+| 11 | Examen Teórico | Fargate, SDKs, Lambda, CloudFormation, SNS, SQS, Step Functions | [Ver evidencia](./ExamenTeoricoModulo3_30Nov/) |
+| 12 | Laboratorio Terraform - EC2| Terraform, EC2 | [Ver evidencia](./Lab_TerraformEC2/) |
+| 13 | Examen Teórico | Terraform, IaC, tags, ECS, S3, X-Ray | [Ver evidencia](./examen15dic/) |
 
 
-*(Esta tabla se actualizará conforme avance en el bootcamp.)*
+*(Esta tabla se actualizará conforme avance el bootcamp.)*
 
 ## 🛠️ Tecnologías y Servicios AWS Manejados
 
