@@ -1,0 +1,58 @@
+{
+    "eventVersion": "1.11",
+    "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAZQ3DSS4VAO7KSGFMG",
+        "arn": "arn:aws:iam::654654478122:user/ManuelAndresBaqueroParra",
+        "accountId": "654654478122",
+        "accessKeyId": "ASIAZQ3DSS4VHUR3QIRT",
+        "userName": "ManuelAndresBaqueroParra",
+        "sessionContext": {
+            "attributes": {
+                "creationDate": "2026-10-27T21:19:39Z",
+                "mfaAuthenticated": "true"
+            }
+        }
+    },
+    "eventTime": "2026-10-27T21:22:04Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "181.53.13.139",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "errorCode": "Client.DryRunOperation",
+    "errorMessage": "Request would have succeeded, but DryRun flag is set.",
+    "requestParameters": {
+        "instancesSet": {
+            "items": [
+                {
+                    "imageId": "ami-04b938437b69a2c9c",
+                    "minCount": 1,
+                    "maxCount": 1
+                }
+            ]
+        },
+        "instanceType": "t2.micro",
+        "blockDeviceMapping": {},
+        "monitoring": {
+            "enabled": false
+        },
+        "disableApiTermination": false,
+        "disableApiStop": false,
+        "clientToken": "5a82c799-fd5c-4d0a-921d-3832c8399aef"
+    },
+    "responseElements": null,
+    "requestID": "83c4a5e5-2aea-4190-956d-9b81af9209ae",
+    "eventID": "64922e57-c5ed-4cac-9b2a-20f72c9954d5",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "654654478122",
+    "eventCategory": "Management",
+    "tlsDetails": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "ec2.us-east-1.amazonaws.com"
+    },
+    "sessionCredentialFromConsole": "true"
+}
